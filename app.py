@@ -9,10 +9,20 @@ st.markdown("""
 <style>
 .block-container { padding-top: 2rem; }
 div[data-testid="stMetric"] {
-    background: #f0f2f6;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 10px;
     padding: 10px 16px;
     margin-top: 6px;
+}
+div[data-testid="stMetric"] label {
+    color: #94a3b8 !important;
+    font-size: 0.85rem !important;
+}
+div[data-testid="stMetric"] [data-testid="stMetricValue"] {
+    color: #e2e8f0 !important;
+    font-size: 1.5rem !important;
+    font-weight: 600 !important;
 }
 </style>
 """, unsafe_allow_html=True)
